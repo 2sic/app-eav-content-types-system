@@ -36,16 +36,23 @@
         var tTypeName = tType == 4 ? "Entity" : tType == 5 ? "ContentType" : "Unknown";
         string targetTitle = "unknown";
         string targetIdentifier = "unknown";
-        if (tType == 5) {
+
+        if (tType == 5)
+        {
           var ct = App.Data.GetContentType(target.KeyString);
-          if (ct == null) {
+          if (ct == null)
+          {
             targetTitle = "Error ContentType not Found; Metadata seems to point to bad entry. Md: " + markerEntity.EntityId + "; KeyString: " + target.KeyString;
-          } else {
+          }
+          else
+          {
             targetTitle = ct.Name;
             targetIdentifier = ct.NameId;
             targetIdentifier = (ct.NameId == targetTitle) ? "" : "(" + ct.NameId + ")";
           }
-        } else if (tType == 4 && target.KeyGuid != null) {
+        }
+        else if (tType == 4 && target.KeyGuid != null)
+        {
           var e = AsItem(App.Data.List.GetOne((Guid)target.KeyGuid));
           targetTitle = e.Title;
           targetIdentifier = e.Guid.ToString();
