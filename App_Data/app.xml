@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.03.00" ExportDate="2026-12-02T06:46:55.2739782+01:00">
+<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.04.00" ExportDate="2026-12-10T08:36:26.9630972+01:00">
   <Header>
     <App Guid="35da6ff4-6936-4d03-9823-f225c396fce2" />
     <Language Default="en-us" />
@@ -389,6 +389,69 @@
             <Value Key="TitleTrue" Value="Don't save value (ephemeral) - will treat this as a temporary variable in the UI" Type="String" />
           </Entity>
         </Attribute>
+        <Attribute StaticName="IsUnique" Type="Boolean" IsTitle="false">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="4b712741-0f61-438a-8e3c-7ce5887fd23d" KeyNumber="35587">
+            <Value Key="CustomJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DefaultValue" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DisableAutoTranslation" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Disabled" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DisableTranslation" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableExperimental" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="InputType" Value="boolean-tristate" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="IsEphemeral" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="IsUnique" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Name" Value="IsDistinct" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Notes" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Placeholder" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Required" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="ValidationRegExJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="VisibleInEditUI" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@Boolean" AttributeSetName="@Boolean" EntityGUID="88d0ad9c-4a70-49a5-a349-8c490c895e8e" KeyNumber="35587">
+            <Value Key="ReverseToggle" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="TitleFalse" Value="Non-Unique (default), multiple items can have the same value" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="TitleIndeterminate" Value="Default Uniqueness: Use field-type default (not unique, except for string-url)" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="TitleTrue" Value="Must be Unique - every value can only exist on a single item (new v23)" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+        </Attribute>
         <Attribute StaticName="ValidationGroup" Type="Empty" IsTitle="false">
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="69cf3253-e0d6-4394-9fb3-eb8945392cb8" KeyNumber="17850">
             <Value Key="CustomJavaScript" Value="" Type="String" />
@@ -591,28 +654,6 @@
         </Attribute>
         <Attribute StaticName="EnableExperimental" Type="Boolean" IsTitle="false">
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="94277a9d-d94c-46f4-abed-eb3276321f57" KeyNumber="24850">
-            <Value Key="CustomJavaScript" Value="" Type="String" />
-            <Value Key="DefaultValue" Value="" Type="String" />
-            <Value Key="Disabled" Value="False" Type="Boolean" />
-            <Value Key="DisableTranslation" Value="False" Type="Boolean" />
-            <Value Key="EnableExperimental" Value="" Type="Boolean" />
-            <Value Key="InputType" Value="boolean-tristate" Type="String" />
-            <Value Key="Name" Value="Enable Experimental Features" Type="String" />
-            <Value Key="Notes" Value="" Type="String" />
-            <Value Key="Placeholder" Value="" Type="String" />
-            <Value Key="Required" Value="False" Type="Boolean" />
-            <Value Key="ValidationRegExJavaScript" Value="" Type="String" />
-            <Value Key="VisibleInEditUI" Value="True" Type="Boolean" />
-          </Entity>
-          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@Boolean" AttributeSetName="@Boolean" EntityGUID="ef92527f-ec0e-4e09-af98-103b41881912" KeyNumber="24850">
-            <Value Key="ReverseToggle" Value="" Type="Boolean" />
-            <Value Key="TitleFalse" Value="Hide experimental settings" Type="String" />
-            <Value Key="TitleIndeterminate" Value="Don't show experimental settings (default)" Type="String" />
-            <Value Key="TitleTrue" Value="Show experimental settings" Type="String" />
-          </Entity>
-        </Attribute>
-        <Attribute StaticName="IsUnique" Type="Boolean" IsTitle="false">
-          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="4b712741-0f61-438a-8e3c-7ce5887fd23d" KeyNumber="35587">
             <Value Key="CustomJavaScript" Value="" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
@@ -631,20 +672,19 @@
             <Value Key="EnableExperimental" Value="" Type="Boolean">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="Formulas" Value="cbdb190f-1f52-4932-a13a-afa36862321a" Type="Entity" />
             <Value Key="InputType" Value="boolean-tristate" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
             <Value Key="IsEphemeral" Value="" Type="Boolean">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="IsUnique" Value="False" Type="Boolean">
+            <Value Key="IsUnique" Value="" Type="Boolean">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="Name" Value="IsDistinct" Type="String">
+            <Value Key="Name" Value="Enable Experimental Features" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="Notes" Value="" Type="String">
+            <Value Key="Notes" Value="&lt;p&gt;As of 2sxc v23 there are no experimental settings.&lt;/p&gt;" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
             <Value Key="Placeholder" Value="" Type="String">
@@ -660,17 +700,17 @@
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
           </Entity>
-          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@Boolean" AttributeSetName="@Boolean" EntityGUID="88d0ad9c-4a70-49a5-a349-8c490c895e8e" KeyNumber="35587">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@Boolean" AttributeSetName="@Boolean" EntityGUID="ef92527f-ec0e-4e09-af98-103b41881912" KeyNumber="24850">
             <Value Key="ReverseToggle" Value="" Type="Boolean">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="TitleFalse" Value="Non-Unique (default), multiple items can have the same value" Type="String">
+            <Value Key="TitleFalse" Value="Hide experimental settings" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="TitleIndeterminate" Value="Uniqueness: Use field-type default (usually false, but true for string-url)" Type="String">
+            <Value Key="TitleIndeterminate" Value="Don't show experimental settings (default)" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="TitleTrue" Value="Must be Unique - every value can only exist on a single item (BETA)" Type="String">
+            <Value Key="TitleTrue" Value="Show experimental settings" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
           </Entity>
@@ -36913,7 +36953,7 @@
     </Entity>
     <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="772dfff1-b236-4aa9-8359-5f53c08ff7bf" AttributeSetName="UiFormula" EntityGUID="859a787b-f9d4-4069-89de-4e51d2a21bd2">
       <Value Key="Enabled" Value="True" Type="Boolean" />
-      <Value Key="Formula" Value="v1(data, context) {&#xA;  var hints = [];&#xA;  if(!data.VisibleInEditUI) hints.push('🥷🏽');&#xA;  if(data.Disabled) hints.push('🔒');&#xA;  if(data.Required) hints.push('✅');&#xA;  if(data.DisableTranslation) hints.push('no 🌐');&#xA;  if(data.DisableAutoTranslation === false) hints.push('auto-🌐');&#xA;  if(data.DisableAutoTranslation === true) hints.push('no auto-🌐');&#xA;  if(data.IsEphemeral) hints.push('no 💾');&#xA;  var hint = hints.length ? ' (' + hints.join(', ') + ')' : '';&#xA;  return data.default + hint; &#xA;}" Type="String">
+      <Value Key="Formula" Value="v2((data, context) =&gt; {&#xA;  var hints = [&#xA;    !data.VisibleInEditUI ? '🥷🏽' : '',&#xA;    data.Disabled ? '🔒' : '',&#xA;    data.Required ? '✅' : '',&#xA;&#x9;  data.DisableTranslation ? 'no 🌐': '',&#xA;&#x9;  data.DisableAutoTranslation === false ? 'auto-🌐': '',&#xA;&#x9;  data.DisableAutoTranslation === true ? 'no auto-🌐': '',&#xA;&#x9;  data.IsEphemeral ? 'no 💾': '',&#xA;&#x9;  data.IsUnique ? '🆔': '',&#xA;  ].filter(v =&gt; v.length);&#xA;  var hint = hints.length ? ' (' + hints.join(', ') + ')' : '';&#xA;  return data.default + hint; &#xA;});" Type="String">
         <Dimension DimensionID="182" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String" />
@@ -45485,20 +45525,6 @@
     </Entity>
     <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="32698880-1c2e-41ab-bcfc-420091d3263f" AttributeSetName="SystemExportDecorator" EntityGUID="0cc2b55b-23bb-4b50-91ff-416484479a4b" KeyGuid="6c5d1062-1628-4b45-8f33-1b93a39f2ac5">
       <Value Key="Configuration" Value="48e9f943-45da-49b4-9ceb-2b91bb6a54be" Type="Entity" />
-    </Entity>
-    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="772dfff1-b236-4aa9-8359-5f53c08ff7bf" AttributeSetName="UiFormula" EntityGUID="cbdb190f-1f52-4932-a13a-afa36862321a">
-      <Value Key="Enabled" Value="True" Type="Boolean">
-        <Dimension DimensionID="182" ReadOnly="false" />
-      </Value>
-      <Value Key="Formula" Value="v2((data, context) =&gt; {&#xA;  return !!data.EnableExperimental;&#xA;});" Type="String">
-        <Dimension DimensionID="182" ReadOnly="false" />
-      </Value>
-      <Value Key="Target" Value="Field.Settings.Visible" Type="String">
-        <Dimension DimensionID="182" ReadOnly="false" />
-      </Value>
-      <Value Key="Title" Value="Field.Settings.Visible" Type="String">
-        <Dimension DimensionID="182" ReadOnly="false" />
-      </Value>
     </Entity>
     <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="5e958dc6-2922-4d68-835c-7b9711538b12" AttributeSetName="NoteDecorator" EntityGUID="1b4dd6db-8eee-4a77-98e3-da19b3ad1152" KeyGuid="acc500b8-ff84-40e6-aa1f-0cd2d762bace">
       <Value Key="Note" Value="&lt;p&gt;2026-04-16 2dm&lt;/p&gt;&#xA;&lt;p&gt;For some special reasons this bundles details cannot be viewed, it will put IIS into a never-ending work and will not recover, you must kill the service. I think it's because it's trying to serialize something, which recurses on itself.&lt;/p&gt;" Type="String">
