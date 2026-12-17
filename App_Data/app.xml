@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.04.00" ExportDate="2026-12-11T12:23:13.4637097+01:00">
+<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="23.00.00" ExportDate="2026-12-17T11:50:19.5580285+01:00">
   <Header>
     <App Guid="35da6ff4-6936-4d03-9823-f225c396fce2" />
     <Language Default="en-us" />
@@ -26139,6 +26139,17 @@
     <AttributeSet StaticName="acc185a7-f300-4468-bce8-d6a64038989d" Name="ToolbarButtonDecorator" Scope="System.Decorators" AlwaysShareConfiguration="false">
       <Attributes>
         <Attribute StaticName="Command" Type="String" IsTitle="true">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@String" AttributeSetName="@String" EntityGUID="dce4d52e-4be4-4662-ae61-0595fb89c53a" KeyNumber="28535">
+            <Value Key="DropdownValues" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="InputType" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="RowCount" Value="" Type="Number">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="3bcbb4da-0920-4584-8b73-f0a8d6cf8345" KeyNumber="28535">
             <Value Key="CustomJavaScript" Value="" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
@@ -26164,10 +26175,13 @@
             <Value Key="IsEphemeral" Value="" Type="Boolean">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
+            <Value Key="IsUnique" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
             <Value Key="Name" Value="Command" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
-            <Value Key="Notes" Value="&lt;p&gt;The command / button this config is for.&lt;/p&gt;" Type="String">
+            <Value Key="Notes" Value="&lt;p&gt;The command(s) / button(s) this config is for.&lt;/p&gt;" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
             <Value Key="Placeholder" Value="" Type="String">
@@ -26183,19 +26197,8 @@
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
           </Entity>
-          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@String" AttributeSetName="@String" EntityGUID="dce4d52e-4be4-4662-ae61-0595fb89c53a" KeyNumber="28535">
-            <Value Key="DropdownValues" Value="" Type="String">
-              <Dimension DimensionID="182" ReadOnly="false" />
-            </Value>
-            <Value Key="InputType" Value="" Type="String">
-              <Dimension DimensionID="182" ReadOnly="false" />
-            </Value>
-            <Value Key="RowCount" Value="" Type="Number">
-              <Dimension DimensionID="182" ReadOnly="false" />
-            </Value>
-          </Entity>
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@string-dropdown-query" AttributeSetName="@string-dropdown-query" EntityGUID="7afa9fdf-5c7a-4815-8fcc-bacefde345cf" KeyNumber="28535">
-            <Value Key="AllowMultiValue" Value="False" Type="Boolean">
+            <Value Key="AllowMultiValue" Value="True" Type="Boolean">
               <Dimension DimensionID="182" ReadOnly="false" />
             </Value>
             <Value Key="EnableEdit" Value="True" Type="Boolean">
@@ -30327,6 +30330,13 @@
             </Value>
           </Entity>
         </Attribute>
+        <Attribute StaticName="QueryParameters" Type="String" IsTitle="false" SysSettings="{&quot;InheritMetadataOf&quot;:&quot;840c14e7-78ec-4f0b-9e1a-b6b2b9b7071d&quot;}">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="a8a7605e-028e-45d1-8820-20eb8dfef7f4" KeyNumber="35589">
+            <Value Key="InputType" Value="string-default" Type="String" />
+            <Value Key="Name" Value="QueryParameters" Type="String" />
+            <Value Key="VisibleInEditUI" Value="True" Type="Boolean" />
+          </Entity>
+        </Attribute>
         <Attribute StaticName="GroupItemHelp" Type="Empty" IsTitle="false" SysSettings="{&quot;InheritMetadataOf&quot;:&quot;ea9c3f94-578f-4c5f-b721-767f38fea57d&quot;}" />
         <Attribute StaticName="GroupHelpMessageUnlicensed" Type="Empty" IsTitle="false" SysSettings="{&quot;InheritMetadataOf&quot;:&quot;effab828-3273-497a-a7af-b93741fa25d5&quot;}" />
         <Attribute StaticName="ItemTooltip" Type="String" IsTitle="false" SysSettings="{&quot;InheritMetadataOf&quot;:&quot;49d939a6-b45c-405b-98e9-b7ee38a9c68a&quot;}" />
@@ -31034,7 +31044,7 @@
             </Value>
           </Entity>
         </Attribute>
-        <Attribute StaticName="GroupAdvanced" Type="Empty" IsTitle="false">
+        <Attribute StaticName="GroupAdvanced" Type="Empty" IsTitle="false" Guid="bc979a50-4842-4750-8ce2-a63fd19e23f9" SysSettings="{&quot;Share&quot;:true}">
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="a9b8afcd-5819-4c26-aeb4-34b91fcc73c1" KeyNumber="35207">
             <Value Key="CustomJavaScript" Value="" Type="String">
               <Dimension DimensionID="182" ReadOnly="false" />
@@ -31086,11 +31096,75 @@
             </Value>
           </Entity>
         </Attribute>
-        <Attribute StaticName="QueryParameters" Type="String" IsTitle="false">
+        <Attribute StaticName="QueryParameters" Type="String" IsTitle="false" Guid="840c14e7-78ec-4f0b-9e1a-b6b2b9b7071d" SysSettings="{&quot;Share&quot;:true}">
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="3dbff41e-7b12-4ffb-a83f-2ec9a440d9db" KeyNumber="35208">
-            <Value Key="InputType" Value="string-default" Type="String" />
-            <Value Key="Name" Value="QueryParameters" Type="String" />
-            <Value Key="VisibleInEditUI" Value="True" Type="Boolean" />
+            <Value Key="CustomJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DefaultValue" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DisableAutoTranslation" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Disabled" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DisableTranslation" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableExperimental" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="InputType" Value="string-default" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="IsEphemeral" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="IsUnique" Value="" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Name" Value="URL Query Parameters" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Notes" Value="&lt;p&gt;Additional url parameters to optimize request, such as OData parameters.&lt;/p&gt;" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Placeholder" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Required" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="ValidationRegExJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="VisibleInEditUI" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@String" AttributeSetName="@String" EntityGUID="1149b17a-f282-46fa-a07b-1387048c259a" KeyNumber="35208">
+            <Value Key="DropdownValues" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="InputType" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="RowCount" Value="" Type="Number">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@string-default" AttributeSetName="@string-default" EntityGUID="e043e3d4-3e5c-4904-9a71-dde14dcc7e0c" KeyNumber="35208">
+            <Value Key="InputFontFamily" Value="monospace" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="RowCount" Value="" Type="Number">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="TextWrapping" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
           </Entity>
         </Attribute>
         <Attribute StaticName="CreateTypes" Type="String" IsTitle="false" SysSettings="{&quot;InheritMetadataOf&quot;:&quot;3329843f-be88-47d2-a2c1-3c16724081d7&quot;}" />
